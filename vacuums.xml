@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<vacuums>
+  <vacuum>
+    <id>1</id>
+    <type>Робот</type>
+    <model>RoboClean X5</model>
+    <powerWatts>1800</powerWatts>
+    <dustCapacity>0.6</dustCapacity>
+    <filterType>HEPA</filterType>
+    <isRobotic>true</isRobotic>
+    <weight>3.5</weight>
+    <manufactureDate>15.03.2024</manufactureDate>
+    <price>25000.0</price>
+  </vacuum>
+  <vacuum>
+    <id>2</id>
+    <type>Вертикальный</type>
+    <model>StandUp Pro</model>
+    <powerWatts>2200</powerWatts>
+    <dustCapacity>1.5</dustCapacity>
+    <filterType>Циклон</filterType>
+    <isRobotic>false</isRobotic>
+    <weight>5.0</weight>
+    <manufactureDate>20.01.2024</manufactureDate>
+    <price>15000.0</price>
+  </vacuum>
+  <vacuum>
+    <id>3</id>
+    <type>Промышленный</type>
+    <model>Heavy Duty 3000</model>
+    <powerWatts>3000</powerWatts>
+    <dustCapacity>5.0</dustCapacity>
+    <filterType>Мешок</filterType>
+    <isRobotic>false</isRobotic>
+    <weight>12.0</weight>
+    <manufactureDate>10.02.2024</manufactureDate>
+    <price>45000.0</price>
+  </vacuum>
+  <vacuum>
+    <id>4</id>
+    <type>Робот</type>
+    <model>SmartBot AI</model>
+    <powerWatts>1600</powerWatts>
+    <dustCapacity>0.5</dustCapacity>
+    <filterType>HEPA</filterType>
+    <isRobotic>true</isRobotic>
+    <weight>2.8</weight>
+    <manufactureDate>05.04.2024</manufactureDate>
+    <price>32000.0</price>
+  </vacuum>
+  <vacuum>
+    <id>5</id>
+    <type>Ручной</type>
+    <model>Compact Mini</model>
+    <powerWatts>1200</powerWatts>
+    <dustCapacity>0.3</dustCapacity>
+    <filterType>Простой</filterType>
+    <isRobotic>false</isRobotic>
+    <weight>2.0</weight>
+    <manufactureDate>12.03.2024</manufactureDate>
+    <price>8500.0</price>
+  </vacuum>
+  <vacuum>
+    <id>6</id>
+    <type>Вертикальный</type>
+    <model>PowerMax V8</model>
+    <powerWatts>2500</powerWatts>
+    <dustCapacity>2.0</dustCapacity>
+    <filterType>HEPA</filterType>
+    <isRobotic>false</isRobotic>
+    <weight>6.5</weight>
+    <manufactureDate>18.02.2024</manufactureDate>
+    <price>22000.0</price>
+  </vacuum>
+  <vacuum>
+    <id>7</id>
+    <type>Робот</type>
+    <model>Navigator Plus</model>
+    <powerWatts>1900</powerWatts>
+    <dustCapacity>0.7</dustCapacity>
+    <filterType>Циклон</filterType>
+    <isRobotic>true</isRobotic>
+    <weight>4.2</weight>
+    <manufactureDate>22.03.2024</manufactureDate>
+    <price>28000.0</price>
+  </vacuum>
+  <vacuum>
+    <id>8</id>
+    <type>Моющий</type>
+    <model>WashMaster 2000</model>
+    <powerWatts>1500</powerWatts>
+    <dustCapacity>3.5</dustCapacity>
+    <filterType>Аква</filterType>
+    <isRobotic>false</isRobotic>
+    <weight>8.0</weight>
+    <manufactureDate>01.02.2024</manufactureDate>
+    <price>35000.0</price>
+  </vacuum>
+  <vacuum>
+    <id>9</id>
+    <type>Промышленный</type>
+    <model>Industrial Pro</model>
+    <powerWatts>3500</powerWatts>
+    <dustCapacity>10.0</dustCapacity>
+    <filterType>Мешок</filterType>
+    <isRobotic>false</isRobotic>
+    <weight>18.0</weight>
+    <manufactureDate>15.01.2024</manufactureDate>
+    <price>65000.0</price>
+  </vacuum>
+  <vacuum>
+    <id>10</id>
+    <type>Робот</type>
+    <model>EcoBot Green</model>
+    <powerWatts>1400</powerWatts>
+    <dustCapacity>0.45</dustCapacity>
+    <filterType>HEPA</filterType>
+    <isRobotic>true</isRobotic>
+    <weight>3.0</weight>
+    <manufactureDate>28.03.2024</manufactureDate>
+    <price>19500.0</price>
+  </vacuum>
+</vacuums>

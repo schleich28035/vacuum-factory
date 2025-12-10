@@ -1,0 +1,4 @@
+дек. 03, 2025 8:16:13 PM com.vacuumfactory.io.TextFileHandler readFromFile
+SEVERE: Ошибка чтения файла vacuums.txt: vacuums.txt (Не удается найти указанный файл)
+дек. 03, 2025 8:17:44 PM com.vacuumfactory.io.TextFileHandler readFromFile
+SEVERE: Ошибка чтения файла vacuums.txt: vacuums.txt (Не удается найти указанный файл)
